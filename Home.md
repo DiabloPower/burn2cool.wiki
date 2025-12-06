@@ -12,11 +12,6 @@ Quick start
 - [Ncurses TUI](https://github.com/DiabloPower/burn2cool/wiki/Ncurses-TUI-%E2%80%94-cpu_throttle_tui): /wiki/TUI
 - [Web UI & REST API](https://github.com/DiabloPower/burn2cool/wiki/Web-UI-&-REST-API): /wiki/Web_UI_and_REST_API
 
-How to use this wiki
-
-- Create or edit pages using the GitHub Wiki web UI ("New Page" / "Edit").
-- Page names map to URLs under `/wiki/<Page-Name>` (spaces become hyphens).
-
 Contributing
 
 - Prefer small, focused edits. For larger documentation changes, open a PR against the main repository and mention that the wiki should be updated.
