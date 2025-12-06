@@ -1,5 +1,3 @@
-# Installation
-
 This page summarizes recommended installation methods and links to deeper guides.
 
 Recommendations
