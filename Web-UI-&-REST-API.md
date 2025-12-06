@@ -1,5 +1,3 @@
-# Web UI & REST API
-
 The daemon embeds a small web dashboard and exposes a JSON REST API. By default the web UI listens on port `8086`.
 
 Endpoints (examples)
