@@ -4,13 +4,13 @@ Welcome to the burn2cool project wiki. This site collects installation instructi
 
 Quick start
 
-- Installation: /wiki/Installation
-- Installer reference: /wiki/Installer
-- Build & Development (assets embedding): /wiki/Build_And_Development
-- Configuration: /wiki/Configuration
-- Control utility (`cpu_throttle_ctl`): /wiki/Control_Utility
-- Ncurses TUI: /wiki/TUI
-- Web UI & REST API: /wiki/Web_UI_and_REST_API
+- [Installation](https://github.com/DiabloPower/burn2cool/wiki/Installation): /wiki/Installation
+- [Installer reference](https://github.com/DiabloPower/burn2cool/wiki/Installer-(install_cpu%E2%80%90throttle.sh)): /wiki/Installer
+- [Build & Development](https://github.com/DiabloPower/burn2cool/wiki/Build-&-Development) (assets embedding): /wiki/Build_And_Development
+- [Configuration](https://github.com/DiabloPower/burn2cool/wiki/Configuration): /wiki/Configuration
+- [Control utility](https://github.com/DiabloPower/burn2cool/wiki/Control-Utility-%E2%80%94-cpu_throttle_ctl) (`cpu_throttle_ctl`): /wiki/Control_Utility
+- [Ncurses TUI](https://github.com/DiabloPower/burn2cool/wiki/Ncurses-TUI-%E2%80%94-cpu_throttle_tui): /wiki/TUI
+- [Web UI & REST API](https://github.com/DiabloPower/burn2cool/wiki/Web-UI-&-REST-API): /wiki/Web_UI_and_REST_API
 
 How to use this wiki
 
