@@ -1,3 +1,9 @@
+## Notable changes (v2 installer)
+
+- Distro compatibility: The installer maps common dependency names to distro-specific packages (Debian/Ubuntu, RHEL/Fedora, SUSE, Alpine, Arch) and improves detection of `ncurses`/`ncursesw` for reliable TUI builds.
+- Firewall idempotency: Firewall rules are checked before being added (ufw, firewalld, nftables, iptables) to avoid duplicate entries.
+- Privileges: The installer no longer auto re-execs with `sudo`. Run the one-liner or the script and it will request privileges only where required.
+
 This page documents the installer script shipped with the project. It supports multiple workflows:
 - Prefer prebuilt release binaries (download & install)
 - Build from source (fallback or forced)
