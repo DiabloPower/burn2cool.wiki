@@ -1,5 +1,3 @@
-# Configuration
-
 Global config file: `/etc/cpu_throttle.conf`
 
 Example file
