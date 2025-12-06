@@ -1,5 +1,3 @@
-# Ncurses TUI — `cpu_throttle_tui`
-
 An optional ncurses TUI provides an in-terminal interface for runtime control and profile management. The TUI uses the same Unix socket as `cpu_throttle_ctl`.
 
 Running the TUI
