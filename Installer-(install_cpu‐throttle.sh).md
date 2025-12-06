@@ -1,5 +1,3 @@
-# Installer (install_cpu-throttle.sh)
-
 This page documents the installer script shipped with the project. It supports multiple workflows:
 - Prefer prebuilt release binaries (download & install)
 - Build from source (fallback or forced)
