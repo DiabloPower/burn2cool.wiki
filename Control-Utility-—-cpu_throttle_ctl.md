@@ -1,5 +1,3 @@
-# Control Utility — `cpu_throttle_ctl`
-
 `cpu_throttle_ctl` is the runtime control utility that communicates with the daemon over a Unix socket (default: `/tmp/cpu_throttle.sock`). It provides a small set of commands for on-the-fly adjustments and profile management.
 
 Usage
