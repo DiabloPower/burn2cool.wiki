@@ -25,4 +25,4 @@ Service installation (manual)
 - Create systemd unit (see Installer page for generated example)
 - `sudo systemctl daemon-reload && sudo systemctl enable --now cpu_throttle.service`
 
-See also: Installer (flags & examples) for advanced options and Configuration for `/etc/cpu_throttle.conf`.
+See also: [Installer](https://github.com/DiabloPower/burn2cool/wiki/Installer-(install_cpu%E2%80%90throttle.sh)) (flags & examples) for advanced options and Configuration for `/etc/cpu_throttle.conf`.
