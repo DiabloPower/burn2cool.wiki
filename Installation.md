@@ -15,8 +15,8 @@ sudo ./cpu_throttle
 Installer — one-liner (preferred for installations requiring a service)
 
 ```bash
-# Pipe the installer and pass installer flags after `--`
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --install-tui -y
+# The installer automatically handles remote execution
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --yes
 ```
 
 Service installation (manual)
