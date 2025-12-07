@@ -10,7 +10,9 @@ Quick start
 - [Configuration](https://github.com/DiabloPower/burn2cool/wiki/Configuration): /wiki/Configuration
 - [Control utility](https://github.com/DiabloPower/burn2cool/wiki/Control-Utility-%E2%80%94-cpu_throttle_ctl) (`cpu_throttle_ctl`): /wiki/Control_Utility
 - [Ncurses TUI](https://github.com/DiabloPower/burn2cool/wiki/Ncurses-TUI-%E2%80%94-cpu_throttle_tui): /wiki/TUI
+- [GUI Tray Application](https://github.com/DiabloPower/burn2cool/wiki/GUI-Tray-Application-%E2%80%94-burn2cool_tray): /wiki/GUI_Tray
 - [Web UI & REST API](https://github.com/DiabloPower/burn2cool/wiki/Web-UI-&-REST-API): /wiki/Web_UI_and_REST_API
+- [Internationalization (i18n)](https://github.com/DiabloPower/burn2cool/wiki/Internationalization-(i18n)): /wiki/I18n
 
 Contributing
 
