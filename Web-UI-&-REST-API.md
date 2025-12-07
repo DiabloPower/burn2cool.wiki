@@ -1,25 +1,51 @@
+# Web UI & REST API
+
 The daemon embeds a small web dashboard and exposes a JSON REST API. By default the web UI listens on port `8086`.
 
 The GUI tray application (`burn2cool_tray`) communicates with the daemon primarily via Unix socket for efficiency, with HTTP as fallback when `--port` is specified.
 
 ## Endpoints (examples)
 
-- `GET /api/v1/status` — returns JSON with current temperature, frequency, and settings
-- `POST /api/v1/control` — send control commands (see examples)
-- `GET /api/v1/profiles` — list saved profiles
-- `POST /api/v1/profiles` — create/save a profile
+- `GET /api/status` — returns JSON with current temperature, frequency, and settings
+- `GET /api/limits` — returns JSON with current frequency limits
+- `GET /api/daemon/version` — returns daemon version info
+- `POST /api/daemon/shutdown` — shuts down the daemon
+- `GET /api/profiles` — list saved profiles
+- `POST /api/profiles` — create a new profile (body: `{"name": "profile_name", "content": "settings_json"}`)
+- `GET /api/profiles/<name>` — get profile content
+- `PUT /api/profiles/<name>` — update profile (body: `{"content": "settings_json"}`)
+- `DELETE /api/profiles/<name>` — delete profile
+- `POST /api/profiles/<name>/load` — load profile by name
+- `POST /api/command` — execute a command (body: `{"cmd": "command_string"}`)
+- `POST /api/settings/<setting>` — update a setting (body: `{"value": number}`)
 
 ## Basic curl examples
 
 - Get status (requires `jq` to pretty print):
 ```bash
-curl -sS http://localhost:8086/api/v1/status | jq .
+curl -sS http://localhost:8086/api/status | jq .
 ```
 
-- Example control request (change safe max frequency):
+- Get profiles:
 ```bash
-curl -X POST http://localhost:8086/api/v1/control -H 'Content-Type: application/json' \
-  -d '{"command":"set-safe-max","args":["3500000"]}'
+curl -sS http://localhost:8086/api/profiles | jq .
+```
+
+- Load a profile:
+```bash
+curl -X POST http://localhost:8086/api/profiles/myprofile/load
+```
+
+- Execute a command (e.g., set max frequency):
+```bash
+curl -X POST http://localhost:8086/api/command -H 'Content-Type: application/json' \
+  -d '{"cmd":"set-safe-max 3500000"}'
+```
+
+- Update a setting (e.g., safe max):
+```bash
+curl -X POST http://localhost:8086/api/settings/safe_max -H 'Content-Type: application/json' \
+  -d '{"value": 3500000}'
 ```
 
 ## Security & firewall
