@@ -1,6 +1,7 @@
 An optional ncurses TUI provides an in-terminal interface for runtime control and profile management. The TUI uses the same Unix socket as `cpu_throttle_ctl`.
 
-Running the TUI
+## Running the TUI
+
 ```bash
 # If you have a prebuilt TUI binary
 chmod +x cpu_throttle_tui
@@ -11,7 +12,8 @@ gcc -std=c11 -Wall -Wextra -pthread cpu_throttle_tui.c -lncurses -o cpu_throttle
 ./cpu_throttle_tui
 ```
 
-Keybindings summary
+## Keybindings summary
+
 - `/` — filter profiles
 - `UP`/`DOWN` — select profiles
 - `l` — load selected profile
@@ -22,6 +24,7 @@ Keybindings summary
 - `D` — send `quit` to daemon
 - `h` — help pane
 
-Notes
+## Notes
+
 - Minimum terminal size: 80×24
 - TUI may optionally be installed by the installer when `--install-tui` is used and a prebuilt TUI is available in release assets.
