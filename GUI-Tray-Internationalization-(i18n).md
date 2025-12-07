@@ -13,18 +13,24 @@ The files organize strings into these top-level objects:
 
 - `menu` — static menu labels and short messages
   - `status_initializing` — initial status label
+  - `language` — language submenu label
   - `profiles_label` — label for the profiles submenu
-  - `refresh` — refresh menu item
+  - `overview` — overview menu item
   - `open_web_ui` — open web UI item
   - `quit` — quit label
   - `failed_fetch_profiles` — message shown when profiles fetch fails
   - `no_profiles_available` — when no profiles are returned
+  - `version_label` — version display format (e.g. "Version: %s")
+  - `about` — about menu item
+
+- `about` — about dialog
+  - `title` — about dialog title
 
 - `status` — strings used for the status line
   - `offline` — shown if daemon unreachable
   - `temperature_na` — temperature not available
   - `frequency_na` — frequency not available
-  - `format` — printf-style format string for temperature and frequency (e.g. `"Status: %d°C, %d kHz"`)
+  - `format` — printf-style format string for temperature and frequency (e.g. `"Status: %d°C, %.1f MHz"`)
 
 - `messages` — notifications (titles and bodies)
   - `loaded_profile_title` — short title for a successful load notification
@@ -33,6 +39,14 @@ The files organize strings into these top-level objects:
   - `load_failed_body` — printf-style body: expects profile name and error message
   - `contact_failed_body` — body when daemon cannot be reached
   - `no_response` — body when daemon returned no parseable response
+  - `language_changed_title` — title for language change notification
+  - `language_changed_body` — printf-style body: expects language name
+  - `version_title` — title for version notification
+  - `version_body` — printf-style body: expects version and port
+
+- `meta` — metadata (optional, not required for validation)
+  - `code` — language code
+  - `name` — human-readable language name
 
 ## How the tray loads locale
 
