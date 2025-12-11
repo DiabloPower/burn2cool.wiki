@@ -56,27 +56,27 @@ Typical flows
 Examples
 - Non-interactive install using prebuilt assets (auto-detect latest release):
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --yes
+curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh | bash -s -- --yes
 ```
 
 - Non-interactive install with firewall enabled (for network access):
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --yes --enable-firewall
+curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh | bash -s -- --yes --enable-firewall
 ```
 
 - Force build from source and enable TUI build:
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --force-build --tui
+curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh | bash -s -- --yes --force-build --tui
 ```
 
 - Install prebuilt TUI companion:
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --install-tui
+curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh | bash -s -- --yes --install-tui
 ```
 
 - Install and activate a skin (archive should contain a manifest.json with an 'id' value):
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --install-skin burn2cool_darkskin.tar.gz
+curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh | bash -s -- --yes --install-skin burn2cool_darkskin.tar.gz
 ```
 
 Web API: upload a skin archive via the HTTP API to the daemon (admin-only). The request must be a JSON object like:
