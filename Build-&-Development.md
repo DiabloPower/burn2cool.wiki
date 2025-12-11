@@ -89,6 +89,17 @@ make cpu_throttle
 make cpu_throttle_tui
 ```
 
+## Running unit tests
+
+The daemon includes basic unit tests for core functions. To run the tests:
+
+```bash
+make
+./cpu_throttle --test
+```
+
+This will execute tests for `base64_decode`, `clamp`, and `read_temp` functions, reporting pass/fail status.
+
 ## Embedding custom assets into the binary
 
 The daemon serves a small web dashboard and related static files. To embed your custom UI files into the binary:
