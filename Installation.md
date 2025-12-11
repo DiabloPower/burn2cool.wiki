@@ -18,14 +18,14 @@ Installer — one-liner (preferred for installations requiring a service)
 
 ```bash
 # The installer automatically handles remote execution
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --yes
+curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh | bash -s -- --yes
 ```
 
 For network access to the web UI, explicitly enable firewall configuration:
 
 ```bash
 # Enable firewall for web UI access (use only on trusted networks)
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh)" -- --yes --enable-firewall
+curl -fsSL https://raw.githubusercontent.com/DiabloPower/burn2cool/main/install_cpu-throttle.sh | bash -s -- --yes --enable-firewall
 ```
 
 Service installation (manual)
