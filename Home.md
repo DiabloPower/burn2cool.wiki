@@ -4,6 +4,7 @@ Welcome to the burn2cool project wiki. This site collects installation instructi
 
 Quick start
 
+- [How It Works](https://github.com/DiabloPower/burn2cool/wiki/How-It-Works): /wiki/How_It_Works
 - [Installation](https://github.com/DiabloPower/burn2cool/wiki/Installation): /wiki/Installation
 - [Installer reference](https://github.com/DiabloPower/burn2cool/wiki/Installer-(install_cpu%E2%80%90throttle.sh)): /wiki/Installer
 - [Build & Development](https://github.com/DiabloPower/burn2cool/wiki/Build-&-Development) (assets embedding): /wiki/Build_And_Development
