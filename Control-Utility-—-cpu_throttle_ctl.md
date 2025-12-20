@@ -17,8 +17,29 @@ Many commands support `--json`/`-j` for JSON output and `--pretty`/`-p` for form
 - `set-safe-max <freq>` — Set maximum CPU frequency in kHz
 - `set-safe-min <freq>` — Set minimum CPU frequency in kHz
 - `set-temp-max <temp>` — Set maximum temperature threshold in °C
-- `set-thermal-zone <num>` — Set thermal zone to monitor (-1=auto, 0-100)
 - `set-use-avg-temp <0|1>` — Use average CPU temperature (0=no, 1=yes)
+- `set-sensor-source <auto|hwmon|thermal>` — Set preferred sensor source (persisted)
+- `set-sensor <path|auto|list>` — Set an explicit sensor path, reset to `auto`, or use `list` to enumerate available sensors
+
+### Information
+
+- `status [--json|-j|--pretty|-p]` — Show current status (temperature, frequency, settings)
+- `limits [--json|-j]` — Print CPU min/max frequency limits
+- `zones [--json|-j]` — Print thermal zones information
+- `sensors [--json|-j|--pretty|-p]` — Print combined sensors JSON (HWMon devices and thermal zones)
+- `version` — Print daemon version
+
+## Examples
+
+Set sensor source to hwmon and list sensors:
+```
+cpu_throttle_ctl set-sensor-source hwmon
+cpu_throttle_ctl sensors --pretty
+```
+Set explicit sensor path to a hwmon input file:
+```
+cpu_throttle_ctl set-sensor /sys/class/hwmon/hwmon7/temp1_input
+```
 
 ### Excluded Types Management
 
