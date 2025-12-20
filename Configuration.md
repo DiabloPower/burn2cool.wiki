@@ -42,7 +42,8 @@ Notes and behavior
 	- `--dry-run` — Do not write frequency changes to the system (simulate only)
 	- `--log <path>` — Append verbose log messages to a file (e.g., `/var/log/cpu_throttle.log`)
 	- `--sensor <path>` — Use a custom sensor path (overrides `sensor` config)
-	- `--thermal-zone <num>` — Manually set thermal zone to use (overrides auto-detect)
+	- `--sensor-source <auto|hwmon|thermal>` — Prefer a sensor source type (overrides auto-detect)
+	- `--sensor [path|list]` — Manually set a sensor path (overrides auto-detect); use `list` to enumerate available sensors
 	- `--avg-temp` — Use average temperature across CPU-related thermal zones
 	- `--safe-min <freq>` / `--safe-max <freq>` — Overrides for frequency min/max
 	- `--temp-max <temp>` — Max temperature threshold in °C
