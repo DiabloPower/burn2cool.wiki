@@ -4,10 +4,15 @@ This page explains the internal workings of the burn2cool CPU throttle daemon, i
 
 ## Data Sources
 
-Temperature data is sourced from the Linux Thermal Subsystem, specifically from files like `/sys/class/thermal/thermal_zone*/temp`. These files provide temperature readings in millidegrees Celsius (e.g., 45000 for 45°C).
+Temperature data is sourced from the system sensor interfaces. On modern kernels the daemon prefers HWMon sensors (files like `/sys/class/hwmon/hwmon*/temp*_input`) and will use them when they appear to be CPU/package sensors. If no suitable HWMon sensor is found it falls back to thermal zones like `/sys/class/thermal/thermal_zone*/temp`.
 
-- **Default behavior**: The daemon auto-detects the best CPU thermal zone (typically `thermal_zone0`) by scanning available zones and preferring those with "cpu" or "x86_pkg_temp" in their type.
-- **Manual override**: Use `--thermal-zone <num>` to specify a particular zone.
+- **Default behavior**: The daemon auto-detects the best CPU sensor — it prefers HWMon sensors when available and otherwise auto-detects a CPU thermal zone (typically `thermal_zone0`) by scanning available zones and preferring those with "cpu" or "x86_pkg_temp" in their type.
+- **Manual override**: Use `--sensor <path>` to explicitly choose a sensor path, or use `--sensor-source <auto|hwmon|thermal>` to prefer a source type. The web UI exposes the detected `sensor` path and `Sensor Source` (HWMon vs Thermal) in the status panel so you can verify which input is used. You can also reset the sensor to `auto` from the web UI (via the Sensor settings modal) to re-enable HWMon-first auto-detection. The Sensor modal (⚙) lets you pick a specific HWMon input or reset to auto, and also manage which sensors/devices are excluded from averaging.
+
+### UI behavior
+- When using thermal zones: the Settings panel shows available thermal zones and the `Excluded Types` input applies to thermal zone types.
+- When using HWMon: the Settings panel shows a summary of available HWMon devices; open the Sensor modal (⚙) to pick a specific device or manage exclusions. The `Excluded Types` control will act on HWMon device names/labels when HWMon mode is active.
+- The `Use Avg Temp` toggle always controls averaging in the currently active mode (thermal zones or HWMon sensors).
 - **Average mode**: With `--avg-temp`, the daemon averages temperatures across all CPU-related thermal zones for more accurate readings. Certain types can be excluded via `excluded_types` (e.g., "int3400,wifi").
 
 ## Timing
